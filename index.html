@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ikyordoo Aondoakaa Daniel | INS205 Assessment</title>
+    
+    <style>
+        /* Base reset to clear default browser spacing and handle standard box sizing */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Animation to make the gradient move smoothly on the background */
+        @keyframes colorFlow {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* Setting up a dark fluid background layout using a moving linear gradient */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #e0e0e0;
+            background: linear-gradient(-45deg, #0a0a0a, #140d20, #09111e, #050505);
+            background-size: 400% 400%;
+            animation: colorFlow 15s ease infinite;
+            padding: 40px 20px;
+            min-height: 100vh;
+        }
+
+        /* Main container with glassmorphism blur effect and subtle dark borders */
+        .container {
+            max-width: 850px;
+            margin: 0 auto;
+            background: rgba(23, 23, 23, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            padding: 40px;
+            border-radius: 16px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.7);
+        }
+
+        /* Header layout styling - centered as required by Task 1 */
+        header {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        header h1 {
+            color: #ffffff;
+            font-size: 2.6rem;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            margin-bottom: 5px;
+        }
+
+        .subtitle {
+            color: #8a8a8a;
+            font-size: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: 600;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            padding-bottom: 20px;
+        }
+
+        h2 {
+            color: #ffffff;
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+
+        /* Defining layout sections with spacing and borders */
+        section {
+            margin-bottom: 35px;
+            padding-bottom: 25px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        section:last-of-type {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        /* Responsive 2-column layout using CSS Grid for "My Info" and "About This Page" cards */
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-top: 15px;
+        }
+
+        /* Card components styling with subtle hover lift interactions */
+        .card {
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-radius: 10px;
+            padding: 20px;
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-3px);
+            border-color: rgba(255, 255, 255, 0.15);
+        }
+
+        .meta-list p {
+            margin-bottom: 8px;
+            font-size: 0.95rem;
+        }
+
+        .meta-list p:last-child {
+            margin-bottom: 0;
+        }
+
+        .meta-list strong {
+            color: #aaaaaa;
+        }
+
+        /* Interactive styling for the mailto connection link button */
+        .btn-container {
+            text-align: center;
+            margin-top: 25px;
+        }
+
+        .mail-button {
+            display: inline-block;
+            padding: 12px 32px;
+            font-size: 1rem;
+            font-weight: 600;
+            color: #ffffff;
+            background-color: #222222; /* Fallback baseline color before JS takes over */
+            text-decoration: none;
+            border-radius: 30px;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+        }
+
+        .mail-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.6);
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            color: #666666;
+            font-size: 0.85rem;
+            letter-spacing: 0.5px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>INS205 Assessment</h1>
+            <div class="subtitle"> Computer Science Department</div>
+        </header>
+
+        <section class="info-grid">
+            <div class="card">
+                <h2>My Info</h2>
+                <div class="meta-list">
+                    <p><strong>Name:</strong> Ikyordoo Aondoakaa Daniel</p>
+                    <p><strong>Matric Number:</strong> UJ/2024/NS/0038</p>
+                    <p><strong>Department:</strong> Computer Science</p>
+                    <p><strong>Level:</strong> 200L</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>About This Page</h2>
+                <p style="font-size: 0.95rem; color: #b5b5b5;">
+                   This page was designed for my INS205 practical assessment to showcase clean layout design using semantic HTML elements and pure CSS styling.
+                </p>
+            </div>
+        </section>
+
+        <section id="about-me">
+            <h2>About Me</h2>
+            <p>
+                My name is Ikyordoo Aondoakaa Daniel. I am a 200-level Computer Science student at the University of Jos, Plateau State. 
+                I have a dream of creating something different, creating a third option. Instead of just blindly following what was already 
+                created for us to control us, why not find a new, untapped path? My goal is to find that path.
+            </p>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Channel</h2>
+            <p style="color: #b5b5b5; margin-bottom: 15px;">
+                You can reach out to me for inquiries via the university portal below.
+            </p>
+            <div class="btn-container">
+                <a href="mailto:2024ns0038@unijos.edu.ng" class="mail-button" id="send-btn">Send Email</a>
+            </div>
+        </section>
+
+        <footer>
+            INS205 Assignment • University of Jos
+        </footer>
+    </div>
+
+    <script>
+    /* -------------------------------------------------------
+       Matric-number → button colour
+       Replace the matric value below with your own number.
+       ------------------------------------------------------- */
+    const matric = "UJ/2024/NS/0038"; // <-- CHANGE THIS TO YOUR MAT. NO. 
+        /* CHANGE NOTHING BEYOND THIS POINT - CHANGE NOTHING BEYOND THIS POINT */
+    function hashString(str) {
+        let hash = 0;
+        for (let i = 0; i < str.length; i++) {
+            hash = (hash * 31 + str.charCodeAt(i)) >>> 0;
+        }
+        return hash;
+    }
+    // Normalise input
+    const normalised = matric.trim().toUpperCase();
+    // Map the hash to a hue value between 0 and 359 degrees
+    const hue = hashString(normalised) % 360;
+    // Build an HSL colour: fixed saturation & lightness, varying hue
+    const buttonColour = `hsl(${hue}, 65%, 45%)`;
+    // Apply the colour to the Send Email button
+    document.getElementById("send-btn").style.background = buttonColour;
+    </script>
+
+</body>
+</html>
